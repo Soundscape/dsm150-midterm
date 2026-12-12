@@ -1,0 +1,27 @@
+[project]
+name = "dsm150-midterm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shaun Farrell", email = "shaun.farrell@vista.co" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipywidgets>=8.1.9",
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pip>=26.3.1",
+    "tensorboard>=2.22.0",
+    "tensorflow>=2.22.0",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+dsm150-midterm = "dsm150_midterm:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
